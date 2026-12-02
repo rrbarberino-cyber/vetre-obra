@@ -412,104 +412,16 @@
   <div class="wrap">
     <div class="plat-top">
       <h2 class="h2" id="h-plat">O que o cliente vê.</h2>
-      <p class="lead">Uma maquete para experimentar. A cada visita, o mapa de fotos, as imagens e o relatório se atualizam. Tudo aqui é ilustração, com dados de exemplo.</p>
+      <p class="lead">Este é o painel que a construtora e o proprietário acessam. Arraste a foto 360° para olhar em volta, toque nos círculos para andar pelo local e veja a planta e as etapas ao lado.</p>
     </div>
-    <div class="moldura" id="maq">
-      <div class="barra">
-        <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="url" translate="no">Condomínio de exemplo · Acompanhamento</span>
-        <span class="demo">Demonstração com dados de exemplo</span>
-      </div>
-
-      <div class="vbar">
-        <div class="vtit"><b>Visita</b><em class="tag">datas de exemplo</em></div>
-        <div class="vsel" id="vsel" role="radiogroup" aria-label="Visita (datas de exemplo)"></div>
-        <button type="button" class="bt bt-p" id="vplay" aria-pressed="false"><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg><span>Reproduzir visitas</span></button>
-      </div>
-
-      <div class="abas" role="tablist" aria-label="Seções da plataforma de demonstração">
-        <button type="button" role="tab" id="t-planta" aria-controls="p-planta" aria-selected="true">Mapa de fotos</button>
-        <button type="button" role="tab" id="t-fotos" aria-controls="p-fotos" aria-selected="false" tabindex="-1">Fotos e voo</button>
-        <button type="button" role="tab" id="t-rel" aria-controls="p-rel" aria-selected="false" tabindex="-1">Relatório</button>
-      </div>
-
-      <div class="painel" role="tabpanel" id="p-planta" aria-labelledby="t-planta">
-        <div class="pl-g">
-          <figure class="pl-f">
-            <svg id="planta" viewBox="0 0 800 500" role="group" aria-labelledby="pl-t pl-d" focusable="false"></svg>
-            <figcaption class="legenda-p" id="pl-leg"></figcaption>
-          </figure>
-          <div class="prevp" aria-live="polite">
-            <div class="prev-f"><svg id="prev" viewBox="0 0 480 300" role="img" aria-label="Foto ilustrada do ponto escolhido" focusable="false"></svg><span class="tagi">Ilustração</span></div>
-            <p class="det-k" id="prevK"></p>
-            <h3 class="det-t" id="prevT"></h3>
-            <button type="button" class="bt bt-p" id="prevB">Abrir em Fotos e voo</button>
-          </div>
-        </div>
-        <ul class="leg" id="leg" aria-label="Legenda do mapa"></ul>
-      </div>
-
-      <div class="painel" role="tabpanel" id="p-fotos" aria-labelledby="t-fotos" hidden>
-        <div class="fv" id="fv" tabindex="0" role="group" aria-label="Imagem ilustrada do condomínio, vista como se fosse de drone. Setas esquerda e direita giram, setas para cima e para baixo inclinam, mais e menos aproximam." >
-          <svg id="cenaV" viewBox="0 0 960 540" role="img" aria-labelledby="fv-t" focusable="false"><title id="fv-t">Ilustração do condomínio de casas em perspectiva, na visita escolhida</title></svg>
-          <span class="tagi" id="tagiT">Ilustração</span>
-          <span class="dica" id="dica" hidden>Arraste para olhar ao redor</span>
-          <div class="mini" id="mini" hidden></div>
-          <span class="fcap" id="fcap" aria-live="polite"></span>
-        </div>
-        <div class="fctl">
-          <div class="grp" role="group" aria-label="Ângulo da imagem" id="ang">
-            <button type="button" class="bt" data-a="0" aria-pressed="true">De cima</button>
-            <button type="button" class="bt" data-a="1" aria-pressed="false">Oblíqua</button>
-            <button type="button" class="bt" data-a="4" aria-pressed="false">360°</button>
-          </div>
-          <div class="grp" role="group" aria-label="Girar e aproximar">
-            <button type="button" class="bt bt-i" id="gE" aria-label="Girar para a esquerda"><svg aria-hidden="true" focusable="false"><use href="#i-l"/></svg></button>
-            <button type="button" class="bt bt-i" id="gD" aria-label="Girar para a direita"><svg aria-hidden="true" focusable="false"><use href="#i-r"/></svg></button>
-            <button type="button" class="bt bt-i" id="zM" aria-label="Aproximar"><svg aria-hidden="true" focusable="false"><use href="#i-mais"/></svg></button>
-            <button type="button" class="bt bt-i" id="zL" aria-label="Afastar"><svg aria-hidden="true" focusable="false"><use href="#i-menos"/></svg></button>
-          </div>
-          <div class="grp" id="p360" role="group" aria-label="Foto 360°: ponto e giro" hidden>
-            <button type="button" class="bt" data-p="0" aria-pressed="false">Portaria</button>
-            <button type="button" class="bt" data-p="1" aria-pressed="true">Via interna</button>
-            <button type="button" class="bt" data-p="2" aria-pressed="false">Praça</button>
-            <button type="button" class="bt" id="pInc">Olhar para cima</button>
-            <button type="button" class="bt" id="pDec">Olhar para baixo</button>
-            <button type="button" class="bt auto" id="pAuto" aria-pressed="false"><span>Giro automático</span></button>
-          </div>
-          <div class="grp voo-a" role="group" aria-label="Voo animado">
-            <button type="button" class="bt bt-p" id="vooP" aria-pressed="false"><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg><span>Reproduzir voo</span></button>
-            <button type="button" class="bt" id="vooR">Reiniciar</button>
-          </div>
-          <div class="grp voo-q" role="group" aria-label="Quadros do voo">
-            <button type="button" class="bt" id="qA">Quadro anterior</button>
-            <span class="qn" id="qN">Quadro 1 de 6</span>
-            <button type="button" class="bt bt-p" id="qP">Próximo quadro</button>
-          </div>
-        </div>
-        <p class="legenda-p" id="fvLeg">Imagens ilustradas, como se fossem de drone, desenhadas para esta demonstração. Arraste a imagem ou use as setas do teclado para girar. No celular, deslize na horizontal ou use os botões. O ângulo 360° é um exemplo de foto esférica: escolha o ponto e olhe ao redor.</p>
-      </div>
-
-      <div class="painel" role="tabpanel" id="p-rel" aria-labelledby="t-rel" hidden>
-        <article class="rp" aria-labelledby="rp-h">
-          <header class="rp-top"><img src="img/logo-branco@2x.png" width="193" height="44" alt="Vetre Fly"><span class="tag tag-d">Relatório de exemplo</span></header>
-          <div class="rp-in">
-            <h3 id="rp-h">Relatório da visita</h3>
-            <p class="rp-m" id="rp-m"></p>
-            <p class="rp-m">Condomínio de exemplo (ilustração). Mesma rota de voo em todas as visitas.</p>
-            <h4 class="rp-h4">Fotos da visita</h4>
-            <div class="rp-im" id="rp-im"></div>
-            <h4 class="rp-h4">Observações gerais</h4>
-            <p class="rp-o" id="rp-o"></p>
-            <p class="rp-n">Registro visual. Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural.</p>
-          </div>
-        </article>
-      </div>
+    <div class="embutido">
+      <iframe src="painel/" title="Painel de acompanhamento de obra, com tour 360° e etapas (dados de exemplo)" loading="lazy" allow="fullscreen"></iframe>
     </div>
-    <p class="aviso"><b>Isto é uma demonstração.</b> Dados, telas e imagens de exemplo, todos ilustrados. A plataforma ainda não é um produto contratável; hoje a entrega é feita em pasta com acesso restrito (veja mais abaixo).</p>
+    <p class="embutido-l"><a href="painel/" target="_blank" rel="noopener">Abrir o painel em tela cheia</a></p>
+    <p class="aviso"><b>Isto é uma demonstração.</b> As fotos 360° são reais, de uma visita de obra. Custos, áreas, etapas e percentuais são fictícios, só para mostrar o formato.</p>
     <figure class="orto">
       <img src="img/ortomosaico-trecho.webp" width="700" height="423" alt="Trecho de ortomosaico real de uma obra, visto de cima" loading="lazy">
-      <figcaption><b>O serviço também entrega mapas reais.</b> Quando o mapeamento é contratado, o cliente recebe um ortomosaico como este, de um levantamento real em São Luís, MA. A maquete acima é ilustração.</figcaption>
+      <figcaption><b>O serviço também entrega mapas reais.</b> Quando o mapeamento é contratado, o cliente recebe um ortomosaico como este, de um levantamento real em São Luís, MA.</figcaption>
     </figure>
   </div>
 </section>
@@ -618,6 +530,5 @@
 </footer>
 
 <script src="js/main.js"></script>
-<script src="js/maquete.js"></script>
 </body>
 </html>

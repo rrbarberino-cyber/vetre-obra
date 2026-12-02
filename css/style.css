@@ -447,3 +447,10 @@ a,summary,.chips button{touch-action:manipulation;-webkit-tap-highlight-color:rg
   .js .cenaD.in .cd-bg,.js .cenaD.in .cd-w1,.js .cenaD.in .cd-w2,.js .cenaD.in .cd-w3,.js .cenaD.in .cd-w4,.js .cenaD.in .cd-phone{animation:none!important}
   .js .cenaD.in .cd-w4{opacity:1}.js .cenaD.in .cd-phone{transform:translateY(-50%)}
 }
+
+/* Painel embutido (iframe de /painel/) */
+.embutido{margin-top:28px;border-radius:14px;overflow:hidden;border:1px solid rgba(8,36,77,.14);box-shadow:0 10px 40px rgba(8,36,77,.14);background:#0a1424}
+.embutido iframe{display:block;width:100%;height:min(86vh,780px);min-height:560px;border:0}
+.embutido-l{margin:10px 0 0;text-align:right;font-size:.9rem}
+.embutido-l a{color:inherit}
+@media(max-width:820px){.embutido iframe{height:min(92svh,820px);min-height:600px}}
