@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acompanhamento de obra com drone | Vetre Fly</title>
+<meta name="description" content="Demonstração do acompanhamento de obra da Vetre Fly: voos periódicos sobre a mesma rota, material em acesso restrito e relatório em PDF. Plataforma mostrada com dados de exemplo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0D1F3C">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.3 3.2 2.8 5.7 6 6l1.2-1.3-2-1-.9.8c-1-.4-1.9-1.3-2.3-2.3l.8-.9-1-2z" fill="currentColor"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z" fill="currentColor"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol><symbol id="i-l" viewBox="0 0 24 24"><path d="M14.5 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol><symbol id="i-r" viewBox="0 0 24 24"><path d="M9.5 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol><symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol><symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol></svg>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="top" id="topo">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Vetre Fly, início"><img src="img/logo-branco@2x.png" width="193" height="44" alt="Vetre Fly"></a>
+    <a class="btn" href="https://wa.me/5598991020193" data-wa="topo" data-msg="Quero ver a demonstração do acompanhamento de obra"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><span class="long">Falar no </span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+<!-- 1. Abertura -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <div class="hero-foto">
+    <img src="img/hero-orto.webp" srcset="img/hero-orto-m.webp 800w, img/hero-orto.webp 1158w" sizes="100vw" width="1158" height="724" alt="Ortomosaico de uma obra visto de cima, com construções, vias de terra e áreas escavadas" fetchpriority="high">
+  </div>
+  <svg class="hero-rota" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-an><path class="dr" pathLength="1" style="--d:3.4s;--a:.5s" d="M1010 150 H1380 V260 H1010 V370 H1380 V480 H1010 V590 H1380"/></svg>
+  <div class="hero-in">
+    <h1 id="h-hero">Seu cliente vê a obra crescer sem sair de casa.</h1>
+    <div class="hero-base">
+      <div>
+        <p class="lead">Voos periódicos de drone, sempre na mesma rota, registram cada etapa. Construtora e proprietário acompanham de onde estiverem, em obras de qualquer porte, das pequenas às grandes.</p>
+        <a class="btn" href="https://wa.me/5598991020193" data-wa="hero" data-msg="Quero ver a demonstração do acompanhamento de obra"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero ver a demonstração</a>
+      </div>
+    </div>
+    <p class="hero-sel">Imagem: levantamento aéreo real de uma obra em São Luís, MA. A plataforma desta página é uma demonstração com dados de exemplo.</p>
+  </div>
+</section>
+
+<!-- 2. Problema -->
+<section class="sec" id="problema" aria-labelledby="h-prob">
+  <div class="wrap prob">
+    <div>
+      <h2 class="h2" id="h-prob">Acompanhar a obra hoje depende de estar lá.</h2>
+      <ul class="prob-lista">
+        <li><b>Visita presencial.</b> O comprador precisa ir ao canteiro, combinar horário e ser acompanhado.</li>
+        <li><b>Fotos soltas.</b> Chegam sem ângulo definido e sem data para comparar.</li>
+        <li><b>Pouca comparação.</b> É difícil ver o que mudou de uma etapa para a outra.</li>
+      </ul>
+    </div>
+    <div class="cenaD" data-an role="img" aria-label="Ilustração: o comprador enfrenta trânsito, sol e poeira para ir até a obra; com um toque, vê a obra na tela do celular">
+      <div class="cd-bg"></div><div class="cd-shade"></div>
+      <p class="cd-w cd-w1" aria-hidden="true">Trânsito.</p>
+      <p class="cd-w cd-w2" aria-hidden="true">Sol.</p>
+      <p class="cd-w cd-w3" aria-hidden="true">Poeira.</p>
+      <p class="cd-w cd-w4" aria-hidden="true">Um toque.</p>
+      <div class="cd-phone" aria-hidden="true">
+        <span class="cd-btn cd-b1"></span><span class="cd-btn cd-b2"></span><span class="cd-btn cd-b3"></span><span class="cd-btn cd-pw"></span>
+        <div class="cd-body"><div class="cd-screen">
+          <div class="cd-sb"><b>9:41</b><i></i><span class="cd-ic"><u></u><u></u><u></u><em></em></span></div>
+          <div class="cd-app"><img src="img/icone-branco.png" width="22" height="22" alt=""><span>Obra<small>Visita 5, exemplo</small></span></div>
+          <div class="cd-photo"><span class="cd-tag">Demonstração</span><span class="cd-pin"></span></div>
+          <div class="cd-ctl"><span class="on">De cima</span><span>Oblíqua</span><span>360°</span></div>
+          <div class="cd-home"></div>
+        </div><div class="cd-glass"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Solução -->
+<section class="sec ice" id="como" aria-labelledby="h-sol">
+  <div class="wrap">
+    <div class="sol-top">
+      <h2 class="h2" id="h-sol">Quatro passos, sempre na mesma rota.</h2>
+      <p class="lead">O acompanhamento transforma cada voo em um registro que se compara com o anterior.</p>
+    </div>
+
+    <article class="passo">
+      <div class="passo-t"><span class="passo-n" aria-hidden="true">1</span><h3>Voo periódico</h3><p>O drone percorre a mesma rota na periodicidade combinada: semanal, quinzenal ou mensal. Assim, uma visita pode ser comparada com a outra.</p></div>
+      <svg class="ilus" viewBox="0 0 520 330" role="img" aria-labelledby="p1-t" focusable="false" data-an>
+        <title id="p1-t">Terreno em planta com a rota do drone se desenhando em faixas</title>
+        <path class="ln fl" d="M60 60 H460 L486 280 H34 Z"/>
+        <path class="ln" d="M120 120 h60 v50 h-60z M300 190 h80 v60 h-80z M330 100 h50 v40 h-50z" stroke-dasharray="4 4"/>
+        <path class="dr rota yls" pathLength="1" style="--d:4.2s;--a:.2s" fill="none" stroke-width="1.6" d="M90 90 H430 V130 H90 V170 H430 V210 H90 V250 H430"/>
+        <g class="drone" style="offset-path:path('M90 90 H430 V130 H90 V170 H430 V210 H90 V250 H430')"><path d="M-9 -9 L9 9 M9 -9 L-9 9" stroke="#1A3461" stroke-width="2" fill="none"/><rect x="-5" y="-4" width="10" height="8" fill="#FFC400" stroke="#0D1F3C" stroke-width="1.2"/></g>
+        <text x="34" y="312">Terreno em planta</text>
+        <text x="300" y="312" class="ap" style="--a:2.6s">A mesma rota a cada visita</text>
+      </svg>
+    </article>
+
+    <article class="passo">
+      <div class="passo-t"><span class="passo-n" aria-hidden="true">2</span><h3>Processamento</h3><p>As fotos do voo são organizadas por data e, quando o mapeamento é contratado, viram um mapa da obra visto de cima.</p></div>
+      <svg class="ilus" viewBox="0 0 520 300" role="img" aria-labelledby="p2-t" focusable="false" data-an>
+        <title id="p2-t">Fotos do voo se juntando em um mapa único</title>
+        <g class="ln fl">
+          <g class="ap" style="--a:0.00s" transform="rotate(4 56 79)"><rect x="30" y="60" width="52" height="38"/><path d="M30 90 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.12s" transform="rotate(6 118 79)"><rect x="92" y="60" width="52" height="38"/><path d="M92 90 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.24s" transform="rotate(-3 180 79)"><rect x="154" y="60" width="52" height="38"/><path d="M154 90 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.36s" transform="rotate(3 56 137)"><rect x="30" y="118" width="52" height="38"/><path d="M30 148 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.48s" transform="rotate(-2 118 137)"><rect x="92" y="118" width="52" height="38"/><path d="M92 148 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.60s" transform="rotate(2 180 137)"><rect x="154" y="118" width="52" height="38"/><path d="M154 148 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.72s" transform="rotate(-3 56 195)"><rect x="30" y="176" width="52" height="38"/><path d="M30 206 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.84s" transform="rotate(-3 118 195)"><rect x="92" y="176" width="52" height="38"/><path d="M92 206 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+          <g class="ap" style="--a:0.96s" transform="rotate(-5 180 195)"><rect x="154" y="176" width="52" height="38"/><path d="M154 206 l14 -12 l12 8 l12 -10 l14 14" fill="none"/></g>
+        </g>
+        <path class="ln dr" pathLength="1" style="--d:1.2s;--a:1.6s" d="M224 150 H300 M290 140 L302 150 L290 160"/>
+        <g class="ap" style="--a:2.3s"><rect class="ln fl" x="320" y="60" width="170" height="180"/><path class="ln" d="M320 120 H490 M320 180 H490 M377 60 V240 M434 60 V240" opacity=".6"/><path class="ln" d="M350 90 h36 v26 h-36z M420 150 h40 v50 h-40z" /><path class="yl" d="M320 60 h12 v12 h-12z"/></g>
+        <text x="30" y="276">Fotos do voo</text>
+        <text x="320" y="276" class="ap" style="--a:2.5s">Mapa montado</text>
+      </svg>
+    </article>
+
+    <article class="passo">
+      <div class="passo-t"><span class="passo-n" aria-hidden="true">3</span><h3>Publicação em acesso restrito</h3><p>O material fica em uma pasta que só os e-mails cadastrados abrem, por sigilo da obra.</p></div>
+      <svg class="ilus" viewBox="0 0 520 300" role="img" aria-labelledby="p3-t" focusable="false" data-an>
+        <title id="p3-t">Pasta com cadeado ligada a três e-mails cadastrados</title>
+        <g class="ln fl"><path d="M50 110 h50 l14 16 h96 v100 h-160z"/></g>
+        <g class="ap" style="--a:.9s"><rect class="yl" x="112" y="160" width="36" height="28"/><path class="ln" d="M120 160 v-12 a10 10 0 0 1 20 0 v12" style="stroke:#0D1F3C"/></g>
+        <path class="ln dr" pathLength="1" style="--d:1.2s;--a:.3s" d="M210 160 C260 160 270 70 330 70 M210 160 H330 M210 160 C260 160 270 250 330 250"/>
+        <g class="ap" style="--a:1.4s">
+          <g class="ln fl"><rect x="330" y="46" width="130" height="48"/><path d="M330 46 L395 76 L460 46"/>
+          <rect x="330" y="136" width="130" height="48"/><path d="M330 136 L395 166 L460 136"/>
+          <rect x="330" y="226" width="130" height="48"/><path d="M330 226 L395 256 L460 226"/></g>
+        </g>
+        <text x="330" y="22" class="ap" style="--a:1.6s">E-mails cadastrados</text>
+        <text x="50" y="256">Pasta com acesso restrito</text>
+      </svg>
+    </article>
+
+    <article class="passo">
+      <div class="passo-t"><span class="passo-n" aria-hidden="true">4</span><h3>O cliente acompanha</h3><p>Construtora e proprietário abrem as imagens no computador ou no celular, sem ir ao canteiro.</p></div>
+      <svg class="ilus" viewBox="0 0 520 300" role="img" aria-labelledby="p4-t" focusable="false" data-an>
+        <title id="p4-t">Computador e celular mostrando a obra com uma linha do tempo</title>
+        <path class="ln dr fl" pathLength="1" style="--d:1.4s" d="M40 40 H360 V220 H40 Z M40 64 H360"/>
+        <g class="ap" style="--a:1s"><path class="ln" d="M60 190 L120 110 L170 150 L230 90 L330 190 Z"/><path class="ln" d="M60 200 H340"/><circle class="yl" cx="150" cy="200" r="7"/></g>
+        <path class="ln dr" pathLength="1" style="--d:.8s;--a:.4s" d="M10 252 H390 M110 252 L110 236"/>
+        <path class="ln dr fl" pathLength="1" style="--d:1.2s;--a:.6s" d="M410 80 H480 V250 H410 Z"/>
+        <g class="ap" style="--a:1.5s"><path class="ln" d="M420 100 h50 v36 h-50z M420 146 h50 v36 h-50z M420 192 h50 v36 h-50z"/></g>
+        <text x="40" y="282">Em casa, no escritório ou no celular</text>
+      </svg>
+    </article>
+
+    <div class="fluxo">
+      <h3>Do voo ao cliente</h3>
+      <svg class="ilus fl-d" viewBox="0 0 1100 190" role="img" aria-labelledby="fl-t" focusable="false" data-an>
+        <title id="fl-t">Fluxo: voo, processamento, plataforma, e depois construtora e proprietário</title>
+        <g class="ln fl"><rect x="10" y="62" width="170" height="56"/><rect x="270" y="62" width="200" height="56"/><rect x="560" y="62" width="190" height="56"/><rect x="860" y="14" width="200" height="56"/><rect x="860" y="110" width="200" height="56"/></g>
+        <g class="ln"><path class="dr" pathLength="1" style="--d:.7s" d="M180 90 H270"/><path class="dr" pathLength="1" style="--d:.7s;--a:.6s" d="M470 90 H560"/><path class="dr" pathLength="1" style="--d:.9s;--a:1.2s" d="M750 90 H805 V42 H860"/><path class="dr" pathLength="1" style="--d:.9s;--a:1.2s" d="M805 90 V138 H860"/></g>
+        <path class="yl" d="M10 62 h10 v10 h-10z"/>
+        <text x="95" y="96" text-anchor="middle">Voo</text><text x="370" y="96" text-anchor="middle">Processamento</text><text x="655" y="96" text-anchor="middle">Plataforma</text><text x="960" y="48" text-anchor="middle">Construtora</text><text x="960" y="144" text-anchor="middle">Proprietário</text>
+        <text x="560" y="150" style="font-size:15px;font-weight:400;fill:#2B4F8A">Hoje: pasta com acesso restrito.</text>
+        <text x="560" y="170" style="font-size:15px;font-weight:400;fill:#2B4F8A">Plataforma: demonstração.</text>
+      </svg>
+      <svg class="ilus fl-m" viewBox="0 0 300 470" role="img" aria-labelledby="fm-t" focusable="false" data-an>
+        <title id="fm-t">Fluxo: voo, processamento, plataforma, e depois construtora e proprietário</title>
+        <g class="ln fl"><rect x="50" y="10" width="200" height="50"/><rect x="50" y="110" width="200" height="50"/><rect x="50" y="210" width="200" height="50"/><rect x="0" y="330" width="140" height="50"/><rect x="160" y="330" width="140" height="50"/></g>
+        <g class="ln"><path class="dr" pathLength="1" style="--d:.5s" d="M150 60 V110"/><path class="dr" pathLength="1" style="--d:.5s;--a:.4s" d="M150 160 V210"/><path class="dr" pathLength="1" style="--d:.7s;--a:.8s" d="M150 260 V295 M70 295 H230 M70 295 V330 M230 295 V330"/></g>
+        <path class="yl" d="M50 10 h10 v10 h-10z"/>
+        <text x="150" y="40" text-anchor="middle">Voo</text><text x="150" y="140" text-anchor="middle">Processamento</text><text x="150" y="240" text-anchor="middle">Plataforma</text><text x="70" y="360" text-anchor="middle" style="font-size:15px">Construtora</text><text x="230" y="360" text-anchor="middle" style="font-size:15px">Proprietário</text>
+        <text x="50" y="410" style="font-size:14px;font-weight:400;fill:#2B4F8A">Hoje: pasta com acesso restrito.</text>
+        <text x="50" y="430" style="font-size:14px;font-weight:400;fill:#2B4F8A">Plataforma: demonstração.</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 4. A obra crescendo -->
+<section class="cresc" id="cresce" aria-labelledby="h-cresc">
+  <div class="palco">
+    <div class="wrap palco-top">
+      <h2 id="h-cresc">A obra crescendo</h2>
+      <span class="rot">Ilustração do conceito, não é uma obra real</span>
+    </div>
+    <div class="wrap cena">
+<svg viewBox="110 20 780 430" role="img" aria-labelledby="cena-t cena-d" id="cenaSvg" focusable="false">
+<title id="cena-t">Ilustração do conceito: prédio crescendo em cinco etapas</title><desc id="cena-d">Corte de um prédio de oito pavimentos que cresce da terraplenagem ao acabamento, visto sempre do mesmo ângulo.</desc>
+<g class="c-chao" fill="none" stroke="#4A72B0" stroke-width="1">
+<path d="M-12 372 l-10 14" opacity=".55"/>
+<path d="M12 372 l-10 14" opacity=".55"/>
+<path d="M36 372 l-10 14" opacity=".55"/>
+<path d="M60 372 l-10 14" opacity=".55"/>
+<path d="M84 372 l-10 14" opacity=".55"/>
+<path d="M108 372 l-10 14" opacity=".55"/>
+<path d="M132 372 l-10 14" opacity=".55"/>
+<path d="M156 372 l-10 14" opacity=".55"/>
+<path d="M180 372 l-10 14" opacity=".55"/>
+<path d="M204 372 l-10 14" opacity=".55"/>
+<path d="M228 372 l-10 14" opacity=".55"/>
+<path d="M252 372 l-10 14" opacity=".55"/>
+<path d="M276 372 l-10 14" opacity=".55"/>
+<path d="M300 372 l-10 14" opacity=".55"/>
+<path d="M324 372 l-10 14" opacity=".55"/>
+<path d="M348 372 l-10 14" opacity=".55"/>
+<path d="M372 372 l-10 14" opacity=".55"/>
+<path d="M396 372 l-10 14" opacity=".55"/>
+<path d="M420 372 l-10 14" opacity=".55"/>
+<path d="M444 372 l-10 14" opacity=".55"/>
+<path d="M468 372 l-10 14" opacity=".55"/>
+<path d="M492 372 l-10 14" opacity=".55"/>
+<path d="M516 372 l-10 14" opacity=".55"/>
+<path d="M540 372 l-10 14" opacity=".55"/>
+<path d="M564 372 l-10 14" opacity=".55"/>
+<path d="M588 372 l-10 14" opacity=".55"/>
+<path d="M612 372 l-10 14" opacity=".55"/>
+<path d="M636 372 l-10 14" opacity=".55"/>
+<path d="M660 372 l-10 14" opacity=".55"/>
+<path d="M684 372 l-10 14" opacity=".55"/>
+<path d="M708 372 l-10 14" opacity=".55"/>
+<path d="M732 372 l-10 14" opacity=".55"/>
+<path d="M756 372 l-10 14" opacity=".55"/>
+<path d="M780 372 l-10 14" opacity=".55"/>
+<path d="M804 372 l-10 14" opacity=".55"/>
+<path d="M828 372 l-10 14" opacity=".55"/>
+<path d="M852 372 l-10 14" opacity=".55"/>
+<path d="M876 372 l-10 14" opacity=".55"/>
+<path d="M900 372 l-10 14" opacity=".55"/>
+<path d="M924 372 l-10 14" opacity=".55"/>
+<path d="M948 372 l-10 14" opacity=".55"/>
+</g>
+<path d="M0 370 H960" fill="none" stroke="#C8D8F0" stroke-width="1.6"/>
+<g id="e1"><path class="mound" d="M0 370 C140 370 200 292 330 292 L650 292 C770 292 820 370 960 370 Z" fill="rgba(74,114,176,.22)" stroke="#C8D8F0" stroke-width="1.4"/>
+<path class="nivel" d="M250 369 H710" fill="none" stroke="#C8D8F0" stroke-width="1" stroke-dasharray="6 6"/></g>
+<g id="e2" fill="none" stroke="#C8D8F0" stroke-width="1.6">
+<g class="est" style="--k:0"><path d="M300 374 V424"/><rect x="291" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:1"><path d="M360 374 V424"/><rect x="351" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:2"><path d="M420 374 V424"/><rect x="411" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:3"><path d="M480 374 V424"/><rect x="471" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:4"><path d="M540 374 V424"/><rect x="531" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:5"><path d="M600 374 V424"/><rect x="591" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<g class="est" style="--k:6"><path d="M660 374 V424"/><rect x="651" y="374" width="18" height="12" fill="rgba(74,114,176,.4)"/></g>
+<rect class="est" style="--k:7" x="288" y="364" width="384" height="10" fill="rgba(74,114,176,.5)"/></g>
+<g id="e3" fill="none" stroke="#C8D8F0" stroke-width="1.6">
+<g class="pav" data-k="0">
+<path d="M300 364 V326"/>
+<path d="M360 364 V326"/>
+<path d="M420 364 V326"/>
+<path d="M480 364 V326"/>
+<path d="M540 364 V326"/>
+<path d="M600 364 V326"/>
+<path d="M660 364 V326"/>
+<rect x="286" y="320" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="1">
+<path d="M300 326 V288"/>
+<path d="M360 326 V288"/>
+<path d="M420 326 V288"/>
+<path d="M480 326 V288"/>
+<path d="M540 326 V288"/>
+<path d="M600 326 V288"/>
+<path d="M660 326 V288"/>
+<rect x="286" y="282" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="2">
+<path d="M300 288 V250"/>
+<path d="M360 288 V250"/>
+<path d="M420 288 V250"/>
+<path d="M480 288 V250"/>
+<path d="M540 288 V250"/>
+<path d="M600 288 V250"/>
+<path d="M660 288 V250"/>
+<rect x="286" y="244" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="3">
+<path d="M300 250 V212"/>
+<path d="M360 250 V212"/>
+<path d="M420 250 V212"/>
+<path d="M480 250 V212"/>
+<path d="M540 250 V212"/>
+<path d="M600 250 V212"/>
+<path d="M660 250 V212"/>
+<rect x="286" y="206" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="4">
+<path d="M300 212 V174"/>
+<path d="M360 212 V174"/>
+<path d="M420 212 V174"/>
+<path d="M480 212 V174"/>
+<path d="M540 212 V174"/>
+<path d="M600 212 V174"/>
+<path d="M660 212 V174"/>
+<rect x="286" y="168" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="5">
+<path d="M300 174 V136"/>
+<path d="M360 174 V136"/>
+<path d="M420 174 V136"/>
+<path d="M480 174 V136"/>
+<path d="M540 174 V136"/>
+<path d="M600 174 V136"/>
+<path d="M660 174 V136"/>
+<rect x="286" y="130" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="6">
+<path d="M300 136 V98"/>
+<path d="M360 136 V98"/>
+<path d="M420 136 V98"/>
+<path d="M480 136 V98"/>
+<path d="M540 136 V98"/>
+<path d="M600 136 V98"/>
+<path d="M660 136 V98"/>
+<rect x="286" y="92" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+<g class="pav" data-k="7">
+<path d="M300 98 V60"/>
+<path d="M360 98 V60"/>
+<path d="M420 98 V60"/>
+<path d="M480 98 V60"/>
+<path d="M540 98 V60"/>
+<path d="M600 98 V60"/>
+<path d="M660 98 V60"/>
+<rect x="286" y="54" width="388" height="6" fill="rgba(74,114,176,.55)"/></g>
+</g>
+<g id="e4">
+<rect class="ved" data-k="0" x="300" y="326" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="1" x="300" y="288" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="2" x="300" y="250" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="3" x="300" y="212" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="4" x="300" y="174" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="5" x="300" y="136" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="6" x="300" y="98" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+<rect class="ved" data-k="7" x="300" y="60" width="360" height="38" fill="rgba(200,216,240,.2)" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g id="e5">
+<g class="aca" data-k="0">
+<rect x="312" y="335" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="335" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="335" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="338" width="36" height="26" fill="#F0F4FA"/>
+<rect x="552" y="335" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="335" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="1">
+<rect x="312" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="297" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="2">
+<rect x="312" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="259" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="3">
+<rect x="312" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="221" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="4">
+<rect x="312" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="183" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="5">
+<rect x="312" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="145" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="6">
+<rect x="312" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="107" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="aca" data-k="7">
+<rect x="312" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="372" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="432" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="492" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="552" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+<rect x="612" y="69" width="36" height="18" fill="#4A72B0" stroke="#C8D8F0" stroke-width="1"/>
+</g>
+<g class="topo" fill="none" stroke="#C8D8F0" stroke-width="1.6"><path d="M286 54 V38 H674 V54"/><path d="M480 38 V8"/></g>
+<g class="arv" fill="none" stroke="#C8D8F0" stroke-width="1.4"><path d="M160 370 V344"/><circle cx="160" cy="330" r="16" fill="rgba(74,114,176,.3)"/></g>
+<g class="arv" fill="none" stroke="#C8D8F0" stroke-width="1.4"><path d="M230 370 V344"/><circle cx="230" cy="330" r="16" fill="rgba(74,114,176,.3)"/></g>
+<g class="arv" fill="none" stroke="#C8D8F0" stroke-width="1.4"><path d="M780 370 V344"/><circle cx="780" cy="330" r="16" fill="rgba(74,114,176,.3)"/></g>
+<g class="arv" fill="none" stroke="#C8D8F0" stroke-width="1.4"><path d="M850 370 V344"/><circle cx="850" cy="330" r="16" fill="rgba(74,114,176,.3)"/></g>
+</g>
+<g id="guin" fill="none" stroke="#C8D8F0" stroke-width="1.4"><path d="M780 370 V40 M770 370 V40 M770 330 L780 310 M770 270 L780 250 M770 210 L780 190 M770 150 L780 130 M770 90 L780 70"/><path d="M560 40 H880 M560 40 L775 22 L880 40 M600 40 V74" /><rect x="592" y="74" width="16" height="12" fill="rgba(74,114,176,.5)"/></g>
+<g id="brk" fill="none" stroke="#FFC400" stroke-width="3" vector-effect="non-scaling-stroke"><path d="M118 54 V28 H146"/><path d="M882 54 V28 H854"/><path d="M118 424 V446 H146"/><path d="M882 424 V446 H854"/></g>
+<text id="lab" x="128" y="52" font-size="15" fill="#C8D8F0"><tspan id="voo-n" font-weight="600">Voo 1</tspan><tspan> · mesmo ângulo</tspan></text>
+</svg>
+    </div>
+    <div class="wrap leitura">
+      <div aria-live="polite"><b id="etNome">Terraplenagem</b><span id="etTxt">O terreno é nivelado. O primeiro voo registra o ponto de partida.</span></div>
+      <div class="chips" role="group" aria-label="Etapas da obra">
+        <button type="button" aria-current="true" aria-label="Etapa 1, terraplenagem">1</button><button type="button" aria-label="Etapa 2, fundação">2</button><button type="button" aria-label="Etapa 3, estrutura">3</button><button type="button" aria-label="Etapa 4, vedação">4</button><button type="button" aria-label="Etapa 5, acabamento">5</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Plataforma -->
+<section class="sec" id="plataforma" aria-labelledby="h-plat">
+  <div class="wrap">
+    <div class="plat-top">
+      <h2 class="h2" id="h-plat">O que o cliente vê.</h2>
+      <p class="lead">Uma maquete para experimentar. A cada visita, o mapa de fotos, as imagens e o relatório se atualizam. Tudo aqui é ilustração, com dados de exemplo.</p>
+    </div>
+    <div class="moldura" id="maq">
+      <div class="barra">
+        <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="url" translate="no">Condomínio de exemplo · Acompanhamento</span>
+        <span class="demo">Demonstração com dados de exemplo</span>
+      </div>
+
+      <div class="vbar">
+        <div class="vtit"><b>Visita</b><em class="tag">datas de exemplo</em></div>
+        <div class="vsel" id="vsel" role="radiogroup" aria-label="Visita (datas de exemplo)"></div>
+        <button type="button" class="bt bt-p" id="vplay" aria-pressed="false"><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg><span>Reproduzir visitas</span></button>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Seções da plataforma de demonstração">
+        <button type="button" role="tab" id="t-planta" aria-controls="p-planta" aria-selected="true">Mapa de fotos</button>
+        <button type="button" role="tab" id="t-fotos" aria-controls="p-fotos" aria-selected="false" tabindex="-1">Fotos e voo</button>
+        <button type="button" role="tab" id="t-rel" aria-controls="p-rel" aria-selected="false" tabindex="-1">Relatório</button>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-planta" aria-labelledby="t-planta">
+        <div class="pl-g">
+          <figure class="pl-f">
+            <svg id="planta" viewBox="0 0 800 500" role="group" aria-labelledby="pl-t pl-d" focusable="false"></svg>
+            <figcaption class="legenda-p" id="pl-leg"></figcaption>
+          </figure>
+          <div class="prevp" aria-live="polite">
+            <div class="prev-f"><svg id="prev" viewBox="0 0 480 300" role="img" aria-label="Foto ilustrada do ponto escolhido" focusable="false"></svg><span class="tagi">Ilustração</span></div>
+            <p class="det-k" id="prevK"></p>
+            <h3 class="det-t" id="prevT"></h3>
+            <button type="button" class="bt bt-p" id="prevB">Abrir em Fotos e voo</button>
+          </div>
+        </div>
+        <ul class="leg" id="leg" aria-label="Legenda do mapa"></ul>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-fotos" aria-labelledby="t-fotos" hidden>
+        <div class="fv" id="fv" tabindex="0" role="group" aria-label="Imagem ilustrada do condomínio, vista como se fosse de drone. Setas esquerda e direita giram, setas para cima e para baixo inclinam, mais e menos aproximam." >
+          <svg id="cenaV" viewBox="0 0 960 540" role="img" aria-labelledby="fv-t" focusable="false"><title id="fv-t">Ilustração do condomínio de casas em perspectiva, na visita escolhida</title></svg>
+          <span class="tagi" id="tagiT">Ilustração</span>
+          <span class="dica" id="dica" hidden>Arraste para olhar ao redor</span>
+          <div class="mini" id="mini" hidden></div>
+          <span class="fcap" id="fcap" aria-live="polite"></span>
+        </div>
+        <div class="fctl">
+          <div class="grp" role="group" aria-label="Ângulo da imagem" id="ang">
+            <button type="button" class="bt" data-a="0" aria-pressed="true">De cima</button>
+            <button type="button" class="bt" data-a="1" aria-pressed="false">Oblíqua</button>
+            <button type="button" class="bt" data-a="4" aria-pressed="false">360°</button>
+          </div>
+          <div class="grp" role="group" aria-label="Girar e aproximar">
+            <button type="button" class="bt bt-i" id="gE" aria-label="Girar para a esquerda"><svg aria-hidden="true" focusable="false"><use href="#i-l"/></svg></button>
+            <button type="button" class="bt bt-i" id="gD" aria-label="Girar para a direita"><svg aria-hidden="true" focusable="false"><use href="#i-r"/></svg></button>
+            <button type="button" class="bt bt-i" id="zM" aria-label="Aproximar"><svg aria-hidden="true" focusable="false"><use href="#i-mais"/></svg></button>
+            <button type="button" class="bt bt-i" id="zL" aria-label="Afastar"><svg aria-hidden="true" focusable="false"><use href="#i-menos"/></svg></button>
+          </div>
+          <div class="grp" id="p360" role="group" aria-label="Foto 360°: ponto e giro" hidden>
+            <button type="button" class="bt" data-p="0" aria-pressed="false">Portaria</button>
+            <button type="button" class="bt" data-p="1" aria-pressed="true">Via interna</button>
+            <button type="button" class="bt" data-p="2" aria-pressed="false">Praça</button>
+            <button type="button" class="bt" id="pInc">Olhar para cima</button>
+            <button type="button" class="bt" id="pDec">Olhar para baixo</button>
+            <button type="button" class="bt auto" id="pAuto" aria-pressed="false"><span>Giro automático</span></button>
+          </div>
+          <div class="grp voo-a" role="group" aria-label="Voo animado">
+            <button type="button" class="bt bt-p" id="vooP" aria-pressed="false"><svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg><span>Reproduzir voo</span></button>
+            <button type="button" class="bt" id="vooR">Reiniciar</button>
+          </div>
+          <div class="grp voo-q" role="group" aria-label="Quadros do voo">
+            <button type="button" class="bt" id="qA">Quadro anterior</button>
+            <span class="qn" id="qN">Quadro 1 de 6</span>
+            <button type="button" class="bt bt-p" id="qP">Próximo quadro</button>
+          </div>
+        </div>
+        <p class="legenda-p" id="fvLeg">Imagens ilustradas, como se fossem de drone, desenhadas para esta demonstração. Arraste a imagem ou use as setas do teclado para girar. No celular, deslize na horizontal ou use os botões. O ângulo 360° é um exemplo de foto esférica: escolha o ponto e olhe ao redor.</p>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-rel" aria-labelledby="t-rel" hidden>
+        <article class="rp" aria-labelledby="rp-h">
+          <header class="rp-top"><img src="img/logo-branco@2x.png" width="193" height="44" alt="Vetre Fly"><span class="tag tag-d">Relatório de exemplo</span></header>
+          <div class="rp-in">
+            <h3 id="rp-h">Relatório da visita</h3>
+            <p class="rp-m" id="rp-m"></p>
+            <p class="rp-m">Condomínio de exemplo (ilustração). Mesma rota de voo em todas as visitas.</p>
+            <h4 class="rp-h4">Fotos da visita</h4>
+            <div class="rp-im" id="rp-im"></div>
+            <h4 class="rp-h4">Observações gerais</h4>
+            <p class="rp-o" id="rp-o"></p>
+            <p class="rp-n">Registro visual. Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <p class="aviso"><b>Isto é uma demonstração.</b> Dados, telas e imagens de exemplo, todos ilustrados. A plataforma ainda não é um produto contratável; hoje a entrega é feita em pasta com acesso restrito (veja mais abaixo).</p>
+    <figure class="orto">
+      <img src="img/ortomosaico-trecho.webp" width="700" height="423" alt="Trecho de ortomosaico real de uma obra, visto de cima" loading="lazy">
+      <figcaption><b>O serviço também entrega mapas reais.</b> Quando o mapeamento é contratado, o cliente recebe um ortomosaico como este, de um levantamento real em São Luís, MA. A maquete acima é ilustração.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 6. Para quem -->
+<section class="sec ice" id="quem" aria-labelledby="h-quem">
+  <div class="wrap">
+    <h2 class="h2" id="h-quem">Para quem serve.</h2>
+    <div class="quem">
+      <div class="q1">
+        <h3>Construtora</h3>
+        <ul>
+          <li>Mostra a obra ao cliente com imagens de todos os ângulos.</li>
+          <li>Pode reduzir visitas ao canteiro feitas só para mostrar andamento.</li>
+          <li>Mantém um histórico datado das etapas, útil para decisões e para conversar com o cliente.</li>
+          <li>Funciona para obras pequenas e para grandes obras.</li>
+        </ul>
+      </div>
+      <div class="q2">
+        <h3>Proprietário ou comprador</h3>
+        <ul>
+          <li>Acompanha sem ir ao canteiro.</li>
+          <li>Vê a obra de todos os ângulos.</li>
+          <li>Compara uma visita com a outra, pela data.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Entrega -->
+<section class="sec dark" id="entrega" aria-labelledby="h-ent">
+  <div class="wrap">
+    <h2 class="h2" id="h-ent" style="margin-bottom:clamp(28px,4vw,56px)">O que é entregue em cada visita.</h2>
+    <div class="ent">
+      <ul class="planilha">
+        <li><h3>Material bruto</h3><p>Fotos e vídeos como saíram do drone, na data do voo.</p></li>
+        <li><h3>Fotos editadas</h3><p>Seleção tratada, de vários ângulos.</p></li>
+        <li><h3>Vídeo</h3><p>Imagens em vídeo da obra. Edição quando combinada.</p></li>
+        <li><h3>Mapeamento</h3><p>Ortomosaico e produtos do levantamento, quando contratado.</p></li>
+        <li><h3>Relatório em PDF</h3><p>Registro da visita, com as imagens da etapa.</p></li>
+      </ul>
+      <div>
+        <div class="prazos"><b>Até 48 h</b><p>após o voo, para o material das visitas.</p><b>Até 3 dias</b><p>após o voo, quando há vídeo editado.</p></div>
+      </div>
+    </div>
+    <div class="pers-wrap">
+      <h3 class="pers-t">Periodicidade</h3>
+      <div class="pers">
+        <div class="per"><h3>Semanal</h3><p>Para obras em ritmo rápido ou fase de muita mudança.</p></div>
+        <div class="per"><h3>Quinzenal</h3><p>Equilíbrio entre acompanhamento e custo.</p></div>
+        <div class="per"><h3>Mensal</h3><p>Para obras de ritmo mais lento ou registro de marcos.</p></div>
+      </div>
+      <p class="pers-n">A duração do contrato depende da obra. Valores sob consulta, conforme o porte e a periodicidade.</p>
+    </div>
+    <div class="hoje">
+      <h3>O que é entregue hoje</h3>
+      <div>
+        <p>Hoje a entrega é feita em uma pasta do Drive com acesso restrito aos e-mails cadastrados, com fotos, vídeo, relatório em PDF e, quando contratado, os produtos de mapeamento.</p>
+        <p>A plataforma mostrada nesta página é uma demonstração do conceito, com dados de exemplo. Ela ainda não é um produto contratável.</p>
+      </div>
+    </div>
+    <p class="aviso" style="margin-top:clamp(24px,3vw,40px)"><b>O acompanhamento é um registro visual.</b> Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural.</p>
+  </div>
+</section>
+
+<!-- 8. Como começar e FAQ -->
+<section class="sec" id="comecar" aria-labelledby="h-com">
+  <div class="wrap com">
+    <div>
+      <h2 class="h2" id="h-com">Como começar.</h2>
+      <ol>
+        <li><span>Você conta onde é a obra e qual o porte.</span></li>
+        <li><span>Combinamos a periodicidade, a duração e quem recebe o acesso.</span></li>
+        <li><span>Fazemos o primeiro voo e entregamos o material na pasta de acesso restrito.</span></li>
+      </ol>
+      <a class="btn" href="https://wa.me/5598991020193" data-wa="comecar" data-msg="Quero ver a demonstração do acompanhamento de obra"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero ver a demonstração</a>
+    </div>
+    <div class="faq" aria-label="Perguntas frequentes">
+      <details><summary>Preciso pedir autorização de voo?</summary><p>Não. A Vetre cuida do voo e da solicitação do espaço aéreo (SARPAS) para cada voo.</p></details>
+      <details><summary>Quem vê as imagens?</summary><p>Somente os e-mails cadastrados, por sigilo da obra.</p></details>
+      <details><summary>O drone substitui a vistoria da engenharia?</summary><p>Não. O acompanhamento é um registro visual. Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural.</p></details>
+      <details><summary>E se chover?</summary><p>O voo depende do tempo. Com chuva ou vento forte, ele é remarcado.</p></details>
+      <details><summary>Serve para obra pequena?</summary><p>Sim. Vale para obras pequenas e grandes. A periodicidade e o escopo são ajustados ao porte, e o valor é sob consulta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dark final" aria-labelledby="h-final">
+  <div class="wrap">
+    <h2 id="h-final">Veja a demonstração com a sua obra em mente.</h2>
+    <a class="btn" href="https://wa.me/5598991020193" data-wa="final" data-msg="Quero ver a demonstração do acompanhamento de obra"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+    <a class="tel" href="https://wa.me/5598991020193" data-wa="final-tel" data-msg="Quero ver a demonstração do acompanhamento de obra">(98) 99102-0193</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/icone-branco.png" width="40" height="40" alt="">
+    <div>
+      <p><strong translate="no">Vetre&nbsp;Fly</strong> · Operadora técnica de drone em São Luís, MA</p>
+      <p>O acompanhamento é um registro visual. Não substitui vistoria presencial, laudo de engenharia nem avaliação estrutural. A plataforma desta página é uma demonstração com dados de exemplo.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/maquete.js"></script>
+</body>
+</html>
